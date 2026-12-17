@@ -540,7 +540,7 @@ public sealed partial class Game1 : Game
                 scoreBoardHoldRemaining = Math.Max(0f, scoreBoardHoldRemaining - elapsed);
                 if (scoreBoardHoldRemaining == 0f)
                 {
-                    StartNewGame();
+                    titleScreen = true;
                     return;
                 }
             }
